@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADTI Mikrobiologiya — Raqamli didaktik vosita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><div class="container navbar"><a class="brand" href="index.html">ADTI Mikro<span>Bio</span></a><button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button><ul class="nav-links" id="navLinks"><li><a href="index.html">Bosh sahifa</a></li><li><a href="student.html">Talaba paneli</a></li><li><a href="teacher.html">O‘qituvchi paneli</a></li><li><a href="#about">Vosita haqida</a></li></ul></div></header>
+<main>
+<section class="hero"><div class="container hero-grid"><div><p class="pill" style="background:rgba(255,255,255,.22);color:white">GitHub Pages uchun root-versiya</p><h1>ADTI Mikrobiologiya fanidan raqamli didaktik vosita</h1><p>Ushbu qayta ishlangan versiyada papka ichidagi fayllar tashqariga chiqarildi: CSS, JS va ma’lumot fayllari asosiy katalogda joylashadi.</p><div class="hero-actions"><a class="btn light" href="student.html">Talaba paneliga o‘tish</a><a class="btn secondary" href="teacher.html">O‘qituvchi paneliga o‘tish</a></div></div><div class="glass-card"><h2>Asosiy imkoniyatlar</h2><ul><li>4 ta kasbiy kompetensiya bloki;</li><li>har bir kompetensiya uchun 50 tadan topshiriq banki;</li><li>lokal AI-rubrika asosida yozma javoblarni baholash;</li><li>inline SVG laborator simulyatorlar;</li><li>Word, Excel va CSV eksport funksiyalari.</li></ul></div></div></section>
+<section class="section" id="about"><div class="container"><div class="section-title"><h2>Kompetensiya bloklari</h2><p>Vosita mikrobiologiya, virusologiya va immunologiya fanlaridagi nazariy bilimlarni klinik-amaliy vaziyatlarda qo‘llashga yo‘naltirilgan.</p></div><div class="grid grid-4" id="competenceGrid"></div></div></section>
+<section class="section" style="background:white"><div class="container"><div class="section-title"><h2>O‘quv modullari</h2><p>Har bir modul kasbiy kompetensiya indikatori va baholash natijasi bilan bog‘langan.</p></div><div class="table-wrap"><table><thead><tr><th>№</th><th>Modul</th><th>Vaqt</th><th>Kutiladigan natija</th></tr></thead><tbody id="moduleRows"></tbody></table></div></div></section>
+<section class="section"><div class="container grid grid-3"><article class="card"><div class="card-icon">🎓</div><h3>Talaba paneli</h3><p>Talaba ma’lumot kiritadi, topshiriqlarni bajaradi, AI baho oladi va natijani eksport qiladi.</p><a class="btn top-space" href="student.html">Ochish</a></article><article class="card"><div class="card-icon">📊</div><h3>O‘qituvchi paneli</h3><p>O‘qituvchi parol orqali kiradi, guruh natijalari va kompetensiya statistikalarini ko‘radi.</p><a class="btn secondary top-space" href="teacher.html">Ochish</a></article><article class="card"><div class="card-icon">🚀</div><h3>GitHub Pages</h3><p>Fayllar repository asosiy qismida joylashadi. Endi <b>assets</b> va <b>data</b> papkalari talab qilinmaydi.</p><a class="btn ghost top-space" href="README.md">README</a></article></div></section>
+</main>
+<footer class="footer"><div class="container">© 2026 ADTI Mikrobiologiya fanidan. Raqamli didaktik vosita. Muallif: Mamadiyev Xusanboy</div></footer>
+<script src="content.js"></script><script src="common.js"></script><script>document.addEventListener('DOMContentLoaded',()=>{renderNav();renderCompetencies('competenceGrid');renderModules('moduleRows')});</script>
+</body></html>
